@@ -1,0 +1,38 @@
+.p
+{
+    color: blue;
+}
+.text 
+{
+    color: green;
+}
+
+#main-text 
+{
+    color: red;
+}
+
+.box 
+{
+    border: 2px solid black;
+}
+
+.simple-box 
+{
+    border: 1px dashed gray;
+}
+
+#special-box 
+{
+    border: 3px solid red;
+}
+
+.container 
+{
+    background: lightgray !important;
+}
+
+#main-container 
+{
+    background: yellow;
+}
